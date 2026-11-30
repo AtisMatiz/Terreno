@@ -491,6 +491,9 @@ sites_alvo:
   - grupocostanevesimoveis.com.br
   # achados em 2026-11-28 (busca web rotina semanal), verificados com anúncios reais:
   - dfimoveis.com.br
+  # achados em 2026-11-30 (busca web rotina semanal), verificados com anúncios reais:
+  - terrasnobrasil.com.br
+  - wterras.com.br
 
 # ---------------------------------------------------------------- orçamentos
 # Limites rígidos, contabilizados em SQLite, para as cotas gratuitas.
