@@ -1,5 +1,5 @@
 {
- "generated_at": "30/11/2026 às 18:33",
+ "generated_at": "30/11/2026 às 18:44",
  "listings": [
   {
    "key": "0858404401e063cd",
@@ -2358,6 +2358,136 @@
    "price_drop": null
   },
   {
+   "key": "554d700d6e50dea6",
+   "source": "olx",
+   "source_id": "1548060558",
+   "url": "https://sp.olx.com.br/vale-do-paraiba-e-litoral-norte/terrenos/lote-terreno-para-venda-tem-53950-metros-quadrados-em-centro-sao-bento-do-sapucai-sao-1548060558",
+   "title": "Lote/Terreno para venda tem 53950 metros quadrados em Centro - São Bento do Sapucaí - São ",
+   "description": "Código do anúncio: 727CECC8<br><br>TERRENO DE 5,4 HECTARES COM VISTA DEFINITIVA PARA A PEDRA DO BAÚ  A 3 KM DO CENTRO DE SÃO BENTO DO SAPUCAÍ<br><br>Imagine abrir a janela todos os dias de frente para o cartão-postal da Serra da Mantiqueira. São 53.950 m² no Bairro dos Pinheiros, com vista panorâmica e definitiva para a Pedra do Baú, nascente própria e infraestrutura de cidade na porta.<br><br>Por menos de R$ 30/m², é uma oportunidade rara: um pedaço da Mantiqueira com vista privilegiada, documentação em ordem e acesso fácil o ano inteiro.<br><br>POR QUE ESTE TERRENO É DIFERENTE<br> Vista panorâmica e definitiva para a Pedra do Baú<br> Nascente própria dentro da área<br> Água e esgoto Sabesp e energia elétrica na porta<br> Apenas 3 km do centro, com só 350 m de estrada de terra<br> Matrícula registrada em zona urbana e documentação 100% regularizada<br> Terreno totalmente cercado<br> IPTU de aprox. R$ 1.400 por ano<br><br>TRÊS FORMAS DE APROVEITAR<br>1. Refúgio da família: chácara ou residência de alto padrão com a montanha como vista principal.<br>2. Renda com turismo: chalés ou pousada para locação por temporada. São Bento do Sapucaí é vizinha de Campos do Jordão e destino consolidado de turismo de montanha, escalada e gastronomia.<br>3. Investimento imobiliário: área ampla, em zona urbana e com infraestrutura na porta, base sólida para um empreendimento (sujeito às aprovações municipais).<br><br>O NÚMERO QUE IMPORTA<br>R$ 1.600.000 por 53.950 m² = R$ 29,66 por m² com vista para a Pedra do Baú. Áreas com essa vista, esse tamanho e essa proximidade do centro dificilmente aparecem no mercado.<br><br>A vista não cabe em uma foto. Agende sua visita e veja pessoalmente  fale agora pelo botão de contato do anúncio.",
+   "price": 1600000.0,
+   "price_first": 1600000.0,
+   "area_ha": 5.395,
+   "price_per_ha": 296570.9,
+   "municipality": "São Bento do Sapucaí",
+   "uf": "SP",
+   "lat": -22.6884605,
+   "lon": -45.7329767,
+   "image": "https://img.olx.com.br/images/21/219612577339781.jpg",
+   "posted_at": "",
+   "score": 0.373,
+   "reasons": [
+    "nascente",
+    "casa",
+    "energia",
+    "cercado",
+    "tranquilo",
+    "bom acesso",
+    "3 km da cidade",
+    "escriturado",
+    "⚠ R$/ha 296.571 (--)",
+    "⚠ preço R$ 1.600.000 (> R$ 1 milhão)",
+    "em São Bento do Sapucaí (zona melhor)"
+   ],
+   "dimensoes": {
+    "agua": {
+     "rotulo": "Água",
+     "nota": 0.375,
+     "peso": 30,
+     "provas": [
+      "nascente"
+     ]
+    },
+    "benfeitorias": {
+     "rotulo": "Benfeitorias",
+     "nota": 0.61,
+     "peso": 20,
+     "provas": [
+      "casa",
+      "energia",
+      "cercado"
+     ]
+    },
+    "silencio": {
+     "rotulo": "Sossego",
+     "nota": 0.28,
+     "peso": 10,
+     "provas": [
+      "tranquilo"
+     ]
+    },
+    "acessibilidade": {
+     "rotulo": "Acesso e distância",
+     "nota": 1.0,
+     "peso": 15,
+     "provas": [
+      "bom acesso",
+      "3 km da cidade"
+     ]
+    },
+    "aptidao": {
+     "rotulo": "Aptidão agroflorestal e solo",
+     "nota": 0.0,
+     "peso": 10,
+     "provas": []
+    },
+    "regularizacao": {
+     "rotulo": "Documentação",
+     "nota": 0.6,
+     "peso": 10,
+     "provas": [
+      "escriturado"
+     ]
+    },
+    "topografia": {
+     "rotulo": "Topografia",
+     "nota": 0.0,
+     "peso": 5,
+     "provas": []
+    },
+    "preco_ha": {
+     "rotulo": "Preço por hectare",
+     "nota": 0.0,
+     "peso": 0,
+     "provas": [
+      "⚠ R$/ha 296.571 (--)"
+     ],
+     "ajuste": -0.15
+    },
+    "preco_absoluto": {
+     "rotulo": "Preço total",
+     "nota": 0.333,
+     "peso": 0,
+     "provas": [
+      "⚠ preço R$ 1.600.000 (> R$ 1 milhão)"
+     ],
+     "ajuste": -0.05
+    },
+    "proximidade_centro": {
+     "rotulo": "Proximidade do centro",
+     "nota": 0.92,
+     "peso": 0,
+     "provas": [
+      "em São Bento do Sapucaí (zona melhor)"
+     ],
+     "ajuste": 0.1
+    }
+   },
+   "first_seen": "2026-11-30T21:44:50+00:00",
+   "last_seen": "2026-11-30T21:44:50+00:00",
+   "area_alqueires": null,
+   "area_alqueire_tipo": "",
+   "distancia_centro_km": 31.6,
+   "destaques": "{\"agua\": \"Nascente\", \"benfeitorias\": \"Casa + energia + cercado\", \"acesso\": \"Bom acesso + 3 km da cidade\", \"documentacao\": \"Escriturado\"}",
+   "estrelas": "[]",
+   "disponibilidade": "desconhecido",
+   "notificavel": 0,
+   "imagem_analise": "{}",
+   "secao": "sitios",
+   "encerramento": "",
+   "is_new": true,
+   "price_drop": null
+  },
+  {
    "key": "37c11dddfe296ba7",
    "source": "olx",
    "source_id": "1545443148",
@@ -4023,6 +4153,67 @@
    "secao": "sitios",
    "encerramento": "",
    "is_new": false
+  },
+  {
+   "key": "4a93711346224dde",
+   "source": "facebook",
+   "source_id": "2575740396261621",
+   "url": "https://www.facebook.com/marketplace/item/2575740396261621",
+   "title": "4 quartos 2 banheiros – Casa",
+   "description": "Chacara para locação 6.400 metros quadrado. Possui uma casa sede dividida ao meio sendo de um lado.  2  quarto sala e cozinha e banheiro e uma área grande na frente coberta com capacidade de até 3 carros também tem fogão a lenha forno de pizza, e do outro lado a casa tem 2 quartos, sala,cozinha,dispensa,banheiro e uma área com fogão a lenha e uma área de serviço, possui uma pequena casa com 1 quarto com banheiro e uma cozinha americana garagem coberta pra 1 carro e mas 2 barracão um grande e um outro menor .\nÁgua de mina uma caixa de 5 mil litros possui também energia solar e um pequeno lago de peixe desativado obs: tem alguns pés de frutas lugar tranquilo possui internet 7km de Sapucai Mirim 13km de Santo Antônio do Pinhal próximo do trevo que vai pra Monteiro Lobato tem  dois fogão a lenha úm em cada casa.",
+   "price": 2500.0,
+   "price_first": 2500.0,
+   "area_ha": 0.64,
+   "price_per_ha": null,
+   "municipality": "Santo Antônio do Pinhal",
+   "uf": "SP",
+   "lat": -22.8250504,
+   "lon": -45.6674063,
+   "image": "https://scontent.fnat2-1.fna.fbcdn.net/v/t39.30808-6/912269802_122282190338258791_2828113500302050176_n.jpg?stp=c0.231.900.900a_dst-jpg_tt6&cstp=mx900x900&ctp=s565x565&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=454cf4&_nc_ohc=bfiQM-EfA18Q7kNvwEJ0EvQ&_nc_oc=AdojOmewuFvm3ZlqxQuSKWSCG-y69ZVo0lpVhzcsXXwiSQEJULRoNGxZA8rStVNcdoY&_nc_zt=23&_nc_ht=scontent.fnat2-1.fna&_nc_gid=8B1Y9mNhWBqQTAJ85Jt5Xg&_nc_ss=78389&oh=00_AQVKzjosp9QHFLzZwiSvHYI4P_B0NFzidxa6MX5rmQLI7A&oe=6B13A982",
+   "posted_at": "",
+   "score": 0.25,
+   "reasons": [
+    "menção a chácara/sítio/fazenda sem outro sinal rural (pode ser nome de bairro)",
+    "++ R$ 2.500/mês"
+   ],
+   "dimensoes": {
+    "preco_mensal": {
+     "rotulo": "Aluguel/mês",
+     "nota": 0.6666666666666666,
+     "peso": 3,
+     "provas": [
+      "++ R$ 2.500/mês"
+     ]
+    },
+    "agua": {
+     "rotulo": "Água",
+     "nota": 0.0,
+     "peso": 2,
+     "provas": []
+    },
+    "benfeitorias": {
+     "rotulo": "Casas",
+     "nota": 0.0,
+     "peso": 3,
+     "provas": [
+      "casa"
+     ]
+    }
+   },
+   "first_seen": "2026-11-30T21:44:50+00:00",
+   "last_seen": "2026-11-30T21:44:50+00:00",
+   "area_alqueires": null,
+   "area_alqueire_tipo": "",
+   "distancia_centro_km": 22.8,
+   "destaques": "{\"benfeitorias\": \"Casa\"}",
+   "estrelas": "[]",
+   "disponibilidade": "desconhecido",
+   "notificavel": 1,
+   "imagem_analise": "{}",
+   "secao": "aluguel",
+   "encerramento": "",
+   "is_new": true,
+   "price_drop": null
   },
   {
    "key": "f796888212de90cf",
@@ -5724,13 +5915,16 @@
    "price_drop": null
   }
  ],
- "new_count": 0,
+ "new_count": 2,
  "sources": [
-  "sdb_scan"
+  "pgfn",
+  "olx",
+  "chavesnamao",
+  "caixa",
+  "facebook"
  ],
  "warnings": [
-  "sp.olx.com.br: bloqueado",
-  "www.arbix.com.br: bloqueado"
+  "caixa: 0 resultados"
  ],
  "secoes": [
   {
