@@ -1,5 +1,5 @@
 {
- "generated_at": "02/12/2026 às 02:59",
+ "generated_at": "02/12/2026 às 03:09",
  "listings": [
   {
    "key": "0858404401e063cd",
@@ -4035,6 +4035,69 @@
    "is_new": false
   },
   {
+   "key": "2d55a1a93bd9301e",
+   "source": "facebook",
+   "source_id": "2300789024191200",
+   "url": "https://www.facebook.com/marketplace/item/2300789024191200",
+   "title": "4 quartos 2 banheiros – Casa",
+   "description": "*Vende-se Fazenda ou faz locação!\n\n  São terras vendidas acima de 1 alqueire terras planas o altas mineraras… São terras para se fazer sítios e casas de passeios para finais de semanas.\n  Excelente para criações de bois de cortes,plantações permanentes…\n\n*Pra vendas terras a partir de 121.000\n*Sao terras planas e altas monteadas.\n\n    *Pra locação…\n*Casa sede + represa +1 alqueire de terra \n      Valor R$ 4.500 por mês.\n*35 alqueires + casa de funcionário área esquerda…Valor R$ 4.900 por mês .\n*25 alqueires +  casarão área direita \n     Valor R$3.900 por mês.\n\n*Toda a propriedade sem a casa sede e sem \n a represa … Sendo uma casa de empregado ou casarão…Valor R$7.500 por mês.\n\n* Pra vendas das terras faz tbm permutas, pega imóveis na negociação das terras.\n\n*Sao 60 alqueires à propriedade toda se caso se interessar em compra está disponível…\n\n*Sobre documentação : Formal de partilha !\n\n*Toda área das propriedades tem nascentes \n\n*Localizacao: Entre Lorena e piquete!\n\n*Agende sua visita ligue :[hidden information]*\n        WhatsApp …",
+   "price": 4500.0,
+   "price_first": 4500.0,
+   "area_ha": 2.42,
+   "price_per_ha": null,
+   "municipality": "Lorena",
+   "uf": "SP",
+   "lat": -22.7367652,
+   "lon": -45.1070876,
+   "image": "https://scontent.fpoj7-1.fna.fbcdn.net/v/t39.30808-6/928338937_2432702110834311_7011871325086209368_n.jpg?stp=c40.0.640.640a_dst-jpg_tt6&cstp=mx640x640&ctp=s565x565&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=454cf4&_nc_ohc=SvIPVqrnSCcQ7kNvwFnvRGA&_nc_oc=Adq5lrTvFy8ZjR0y84gT3A_0tb1q7ozy7rq62PYNLLitzK6wU-CLBH31kOMo7t89wD4&_nc_zt=23&_nc_ht=scontent.fpoj7-1.fna&_nc_gid=ZfxDFQsrzygOdCQmLA_VtA&_nc_ss=78389&oh=00_AQWi7KwtdqiHeqJs9U2o2Vtr6lR6qxHC49zTbZQ4sdAcgA&oe=6B1576C3",
+   "posted_at": "2026-12-01T22:47:31+00:00",
+   "score": 0.25,
+   "reasons": [
+    "R$ 4.500/mês",
+    "++ nascente"
+   ],
+   "dimensoes": {
+    "preco_mensal": {
+     "rotulo": "Aluguel/mês",
+     "nota": 0.0,
+     "peso": 3,
+     "provas": [
+      "R$ 4.500/mês"
+     ]
+    },
+    "agua": {
+     "rotulo": "Água",
+     "nota": 1.0,
+     "peso": 2,
+     "provas": [
+      "nascente"
+     ]
+    },
+    "benfeitorias": {
+     "rotulo": "Casas",
+     "nota": 0.0,
+     "peso": 3,
+     "provas": [
+      "casa"
+     ]
+    }
+   },
+   "first_seen": "2026-12-02T06:09:44+00:00",
+   "last_seen": "2026-12-02T06:09:44+00:00",
+   "area_alqueires": 1.0,
+   "area_alqueire_tipo": "paulista",
+   "distancia_centro_km": 78.8,
+   "destaques": "{\"agua\": \"Nascente\", \"benfeitorias\": \"Casa\"}",
+   "estrelas": "[]",
+   "disponibilidade": "desconhecido",
+   "notificavel": 1,
+   "imagem_analise": "{}",
+   "secao": "aluguel",
+   "encerramento": "",
+   "is_new": true,
+   "price_drop": null
+  },
+  {
    "key": "4a93711346224dde",
    "source": "facebook",
    "source_id": "2575740396261621",
@@ -5295,6 +5358,118 @@
    "price_drop": null
   },
   {
+   "key": "65d747a8d4de7e20",
+   "source": "olx",
+   "source_id": "1557485418",
+   "url": "https://sp.olx.com.br/vale-do-paraiba-e-litoral-norte/terrenos/sitio-residencial-bairro-agua-soca-11-alqueires-sao-jose-dos-campos-sp-1557485418",
+   "title": "Sitio residencial bairro agua soca 11 alqueires sao jose dos campos sp",
+   "description": "",
+   "price": 1800000.0,
+   "price_first": 1800000.0,
+   "area_ha": 26.62,
+   "price_per_ha": 67618.33,
+   "municipality": "São José dos Campos",
+   "uf": "SP",
+   "lat": -23.1867782,
+   "lon": -45.8854538,
+   "image": "",
+   "posted_at": "",
+   "score": 0.17,
+   "reasons": [
+    "casa",
+    "R$/ha 67.618 (++)",
+    "⚠ preço R$ 1.800.000 (> R$ 1 milhão)",
+    "26.2 km do centro de interesse (0)"
+   ],
+   "dimensoes": {
+    "agua": {
+     "rotulo": "Água",
+     "nota": 0.0,
+     "peso": 30,
+     "provas": []
+    },
+    "benfeitorias": {
+     "rotulo": "Benfeitorias",
+     "nota": 0.35,
+     "peso": 20,
+     "provas": [
+      "casa"
+     ]
+    },
+    "silencio": {
+     "rotulo": "Sossego",
+     "nota": 0.0,
+     "peso": 10,
+     "provas": []
+    },
+    "acessibilidade": {
+     "rotulo": "Acesso e distância",
+     "nota": 0.0,
+     "peso": 15,
+     "provas": []
+    },
+    "aptidao": {
+     "rotulo": "Aptidão agroflorestal e solo",
+     "nota": 0.0,
+     "peso": 10,
+     "provas": []
+    },
+    "regularizacao": {
+     "rotulo": "Documentação",
+     "nota": 0.0,
+     "peso": 10,
+     "provas": []
+    },
+    "topografia": {
+     "rotulo": "Topografia",
+     "nota": 0.0,
+     "peso": 5,
+     "provas": []
+    },
+    "preco_ha": {
+     "rotulo": "Preço por hectare",
+     "nota": 1.0,
+     "peso": 0,
+     "provas": [
+      "R$/ha 67.618 (++)"
+     ],
+     "ajuste": 0.15
+    },
+    "preco_absoluto": {
+     "rotulo": "Preço total",
+     "nota": 0.333,
+     "peso": 0,
+     "provas": [
+      "⚠ preço R$ 1.800.000 (> R$ 1 milhão)"
+     ],
+     "ajuste": -0.05
+    },
+    "proximidade_centro": {
+     "rotulo": "Proximidade do centro",
+     "nota": 0.5,
+     "peso": 0,
+     "provas": [
+      "26.2 km do centro de interesse (0)"
+     ],
+     "ajuste": 0.0
+    }
+   },
+   "first_seen": "2026-12-02T06:09:44+00:00",
+   "last_seen": "2026-12-02T06:09:44+00:00",
+   "area_alqueires": null,
+   "area_alqueire_tipo": "",
+   "distancia_centro_km": 26.2,
+   "destaques": "{\"benfeitorias\": \"Casa\"}",
+   "estrelas": "[]",
+   "disponibilidade": "desconhecido",
+   "notificavel": 1,
+   "imagem_analise": "{}",
+   "secao": "sitios",
+   "encerramento": "",
+   "is_new": true,
+   "price_drop": null
+  },
+  {
    "key": "99e2a5a1bf4391c5",
    "source": "olx",
    "source_id": "1542686657",
@@ -5795,12 +5970,17 @@
    "price_drop": null
   }
  ],
- "new_count": 0,
+ "new_count": 2,
  "sources": [
-  "sdb_scan"
+  "pgfn",
+  "olx",
+  "chavesnamao",
+  "caixa",
+  "facebook"
  ],
  "warnings": [
-  "sdb_scan: 0 resultados"
+  "pgfn: 0 resultados",
+  "caixa: 0 resultados"
  ],
  "secoes": [
   {
