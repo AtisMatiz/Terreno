@@ -5797,21 +5797,10 @@
  ],
  "new_count": 0,
  "sources": [
-  "imobiliaria_crawl"
+  "sdb_scan"
  ],
  "warnings": [
-  "arboimoveis.com.br: bloqueado",
-  "geracaoimoveis.com.br: bloqueado",
-  "imobiliariamaciel.com.br: bloqueado",
-  "imovelweb.com.br: bloqueado",
-  "leilaoimovel.com.br: bloqueado",
-  "novafreitas.com.br: bloqueado",
-  "venda-imoveis.caixa.gov.br: bloqueado",
-  "vivareal.com.br: bloqueado",
-  "wimoveis.com.br: bloqueado",
-  "www.superbid.net: bloqueado",
-  "zapimoveis.com.br: bloqueado",
-  "zukerman.com.br: bloqueado"
+  "sdb_scan: 0 resultados"
  ],
  "secoes": [
   {
