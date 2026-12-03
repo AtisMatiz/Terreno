@@ -1,5 +1,5 @@
 {
- "generated_at": "02/12/2026 às 03:12",
+ "generated_at": "03/12/2026 às 07:26",
  "listings": [
   {
    "key": "0858404401e063cd",
@@ -4673,6 +4673,124 @@
    "price_drop": null
   },
   {
+   "key": "9862fdd970a27762",
+   "source": "imobiliaria_crawl",
+   "source_id": "",
+   "url": "https://www.santamartaimoveis.com.br/detalhes-imovel/1818-sitio-venda-santa-cecilia-cruzeiro-sp.html",
+   "title": "SÍTIO COM 33,68 HECTARES, CASA SEDE E LAZER | CRUZEIRO-SP",
+   "description": "SÍTIO COM 33,68 HECTARES, CASA SEDE E LAZER | CRUZEIRO-SP CASA AMPLA, LAGO COM TILÁPIAS, PESQUEIROS, QUADRA DE AREIA E POMAR LOCALIZAÇÃO: Estrada Mu...",
+   "price": 1600000.0,
+   "price_first": 1600000.0,
+   "area_ha": 33.68,
+   "price_per_ha": 47505.94,
+   "municipality": "Cruzeiro",
+   "uf": "SP",
+   "lat": -22.5783685,
+   "lon": -44.9642044,
+   "image": "https://www.santamartaimoveis.com.br/imgs/600x315-destaque-center:big-7bf01053346b83cc0d90f09a357adc2b.jpg",
+   "posted_at": "",
+   "score": 0.215,
+   "reasons": [
+    "lago/açude",
+    "casa sede",
+    "frutíferas",
+    "R$/ha 47.506 (++)",
+    "⚠ preço R$ 1.600.000 (> R$ 1 milhão)",
+    "⚠ 99 km do centro de interesse (---)"
+   ],
+   "dimensoes": {
+    "agua": {
+     "rotulo": "Água",
+     "nota": 0.25,
+     "peso": 30,
+     "provas": [
+      "lago/açude"
+     ]
+    },
+    "benfeitorias": {
+     "rotulo": "Benfeitorias",
+     "nota": 0.85,
+     "peso": 20,
+     "provas": [
+      "casa sede"
+     ]
+    },
+    "silencio": {
+     "rotulo": "Sossego",
+     "nota": 0.0,
+     "peso": 10,
+     "provas": []
+    },
+    "acessibilidade": {
+     "rotulo": "Acesso e distância",
+     "nota": 0.0,
+     "peso": 15,
+     "provas": []
+    },
+    "aptidao": {
+     "rotulo": "Aptidão agroflorestal e solo",
+     "nota": 0.2,
+     "peso": 10,
+     "provas": [
+      "frutíferas"
+     ]
+    },
+    "regularizacao": {
+     "rotulo": "Documentação",
+     "nota": 0.0,
+     "peso": 10,
+     "provas": []
+    },
+    "topografia": {
+     "rotulo": "Topografia",
+     "nota": 0.0,
+     "peso": 5,
+     "provas": []
+    },
+    "preco_ha": {
+     "rotulo": "Preço por hectare",
+     "nota": 1.0,
+     "peso": 0,
+     "provas": [
+      "R$/ha 47.506 (++)"
+     ],
+     "ajuste": 0.15
+    },
+    "preco_absoluto": {
+     "rotulo": "Preço total",
+     "nota": 0.333,
+     "peso": 0,
+     "provas": [
+      "⚠ preço R$ 1.600.000 (> R$ 1 milhão)"
+     ],
+     "ajuste": -0.05
+    },
+    "proximidade_centro": {
+     "rotulo": "Proximidade do centro",
+     "nota": 0.0,
+     "peso": 0,
+     "provas": [
+      "⚠ 99 km do centro de interesse (---)"
+     ],
+     "ajuste": -0.15
+    }
+   },
+   "first_seen": "2026-12-03T10:26:42+00:00",
+   "last_seen": "2026-12-03T10:26:42+00:00",
+   "area_alqueires": null,
+   "area_alqueire_tipo": "",
+   "distancia_centro_km": 99.0,
+   "destaques": "{\"agua\": \"Lago/açude\", \"benfeitorias\": \"Casa sede\", \"solo\": \"Frutíferas\"}",
+   "estrelas": "[]",
+   "disponibilidade": "desconhecido",
+   "notificavel": 1,
+   "imagem_analise": "{}",
+   "secao": "sitios",
+   "encerramento": "",
+   "is_new": true,
+   "price_drop": null
+  },
+  {
    "key": "1a91c4d6234c545c",
    "source": "imobiliaria_crawl",
    "source_id": "",
@@ -5575,108 +5693,6 @@
    "is_new": false
   },
   {
-   "key": "c52a438f4f95f77a",
-   "source": "imobiliaria_crawl",
-   "source_id": "",
-   "url": "https://www.palermodecastro.com.br/1906/imoveis/venda-chacara-area-rural-de-paraibuna-paraibuna-sp",
-   "title": "Sítio 7,26 ha em Paraibuna | Vista para o Rio e Perto do Asfalto",
-   "description": "Procurando o lugar ideal para construir sua chácara, casa de campo ou investir em uma área com alto potencial de valorização?​Este terreno de 72...",
-   "price": null,
-   "price_first": null,
-   "area_ha": 7.26,
-   "price_per_ha": null,
-   "municipality": "",
-   "uf": "",
-   "lat": null,
-   "lon": null,
-   "image": "https://www.palermodecastro.com.br/admin/imovel/mini/20260827T1313150300-470328489.jpg",
-   "posted_at": "",
-   "score": 0.113,
-   "reasons": [
-    "rio/riacho"
-   ],
-   "dimensoes": {
-    "agua": {
-     "rotulo": "Água",
-     "nota": 0.375,
-     "peso": 30,
-     "provas": [
-      "rio/riacho"
-     ]
-    },
-    "benfeitorias": {
-     "rotulo": "Benfeitorias",
-     "nota": 0.0,
-     "peso": 20,
-     "provas": []
-    },
-    "silencio": {
-     "rotulo": "Sossego",
-     "nota": 0.0,
-     "peso": 10,
-     "provas": []
-    },
-    "acessibilidade": {
-     "rotulo": "Acesso e distância",
-     "nota": 0.0,
-     "peso": 15,
-     "provas": []
-    },
-    "aptidao": {
-     "rotulo": "Aptidão agroflorestal e solo",
-     "nota": 0.0,
-     "peso": 10,
-     "provas": []
-    },
-    "regularizacao": {
-     "rotulo": "Documentação",
-     "nota": 0.0,
-     "peso": 10,
-     "provas": []
-    },
-    "topografia": {
-     "rotulo": "Topografia",
-     "nota": 0.0,
-     "peso": 5,
-     "provas": []
-    },
-    "preco_ha": {
-     "rotulo": "Preço por hectare",
-     "nota": 0.5,
-     "peso": 0,
-     "provas": [],
-     "ajuste": 0.0
-    },
-    "preco_absoluto": {
-     "rotulo": "Preço total",
-     "nota": 0.5,
-     "peso": 0,
-     "provas": [],
-     "ajuste": 0.0
-    },
-    "proximidade_centro": {
-     "rotulo": "Proximidade do centro",
-     "nota": 0.5,
-     "peso": 0,
-     "provas": [],
-     "ajuste": 0.0
-    }
-   },
-   "first_seen": "2026-09-03T14:06:50+00:00",
-   "last_seen": "2026-09-03T14:06:50+00:00",
-   "area_alqueires": null,
-   "area_alqueire_tipo": "",
-   "distancia_centro_km": null,
-   "destaques": "{\"agua\": \"Rio/riacho\"}",
-   "estrelas": "[]",
-   "disponibilidade": "desconhecido",
-   "notificavel": 1,
-   "imagem_analise": "{}",
-   "secao": "sitios",
-   "encerramento": "",
-   "is_new": false
-  },
-  {
    "key": "eefb10b0706fa3b1",
    "source": "imobiliaria_crawl",
    "source_id": "",
@@ -5970,16 +5986,23 @@
    "price_drop": null
   }
  ],
- "new_count": 0,
+ "new_count": 1,
  "sources": [
-  "leilao"
+  "imobiliaria_crawl"
  ],
  "warnings": [
-  "leilaoonline.net: bloqueado",
-  "milanleiloes.com.br: bloqueado",
-  "www.leilaoimovel.com.br: bloqueado",
-  "www.portalzuk.com.br: bloqueado",
-  "www.superbid.net: bloqueado"
+  "arboimoveis.com.br: bloqueado",
+  "geracaoimoveis.com.br: bloqueado",
+  "imobiliariamaciel.com.br: bloqueado",
+  "imovelweb.com.br: bloqueado",
+  "leilaoimovel.com.br: bloqueado",
+  "novafreitas.com.br: bloqueado",
+  "venda-imoveis.caixa.gov.br: bloqueado",
+  "vivareal.com.br: bloqueado",
+  "wimoveis.com.br: bloqueado",
+  "www.superbid.net: bloqueado",
+  "zapimoveis.com.br: bloqueado",
+  "zukerman.com.br: bloqueado"
  ],
  "secoes": [
   {
