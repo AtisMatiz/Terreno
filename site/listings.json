@@ -1,5 +1,5 @@
 {
- "generated_at": "04/12/2026 às 14:10",
+ "generated_at": "04/12/2026 às 14:24",
  "listings": [
   {
    "key": "0858404401e063cd",
@@ -5593,7 +5593,7 @@
    "source_id": "19113272",
    "url": "https://www.chavesnamao.com.br/imovel/fazenda-a-venda-com-garagem-sp-sao-jose-dos-campos-turvo-20025m2-RS600000/id-19113272/",
    "title": "Chácara Rural - Bairro do Turvo - 2 Dormitórios - 20.025m².",
-   "description": "Chácara Rural - Bairro do Turvo - 2 Dormitórios - 20.025m².  Esta chácara está localizada no bairro do turvo, possui fácil acesso as principais vias da cidade.  Conheças as principais vias características desta Chácara:  - 20.025m² Área do terreno - 2 Dormitórios Amplos - Sala Ampla c/ Lareira a lenha - Cozinha Independente - Fogão a Lenha  - 1 Banheiro Bem Amplo - Área de serviços - Internet Fibra da Vivo - Churrasqueira  Diferenciais Exclusivos:  - Espaço para vinte vagas de garagem - Pé de Acerola - Pé de Goiaba - 2 Canil - 1 Lago com peixes Tilápia, Dourado, algumas espécies. - Documentação de Imóvel Rural Cadastrado pelo Incra  - Escritura em ordem  Que tal agendar uma visita e conhecer este imóvel hoje mesmo ?  Também temos imóveis no Alto da Ponte, Altos da Vila Paiva, Bairro dos Ferreiras, Buquirinha, Caetê, Centro de SJCampos, Colinas do Parahyba, São Geraldo, Residencial Nova Cristina, Espelho D`agua, Mantiqueira, Jardim Altos de Santana, Jardim Boa Vista, Jardim Jaci, Jardim Maringá, Jardim Telespark, São Francisco Xavier, Vila César, Vila Letônia, Vila Machado, Vila Paiva, Vila São Geraldo e imóveis localizados próximo ao Parque da cidade, mercado produtor, avenida Rui Barbosa entre outros.  O Grupo Kaza atua com foco em atender seus clientes com excelência, seja em locação, vendas de imóveis prontos, usados ou mesmo nos principais lançamentos da região de São José dos Campos.  Vem você também para o Grupo kaza, excelência em consultoria imobiliária.  As informações contidas neste anúncio foram informadas pelo proprietário (a) do imóvel e possuem seus direitos reservados.. ref. 62683 atualizado em 01/12.",
+   "description": "Chácara Rural - Bairro do Turvo - 2 Dormitórios - 20.025m².  Esta chácara está localizada no bairro do turvo, possui fácil acesso as principais vias da cidade.  Conheças as principais vias características desta Chácara:  - 20.025m² Área do terreno - 2 Dormitórios Amplos - Sala Ampla c/ Lareira a lenha - Cozinha Independente - Fogão a Lenha  - 1 Banheiro Bem Amplo - Área de serviços - Internet Fibra da Vivo - Churrasqueira  Diferenciais Exclusivos:  - Espaço para vinte vagas de garagem - Pé de Acerola - Pé de Goiaba - 2 Canil - 1 Lago com peixes Tilápia, Dourado, algumas espécies. - Documentação de Imóvel Rural Cadastrado pelo Incra  - Escritura em ordem  Que tal agendar uma visita e conhecer este imóvel hoje mesmo ?  Também temos imóveis no Alto da Ponte, Altos da Vila Paiva, Bairro dos Ferreiras, Buquirinha, Caetê, Centro de SJCampos, Colinas do Parahyba, São Geraldo, Residencial Nova Cristina, Espelho D`agua, Mantiqueira, Jardim Altos de Santana, Jardim Boa Vista, Jardim Jaci, Jardim Maringá, Jardim Telespark, São Francisco Xavier, Vila César, Vila Letônia, Vila Machado, Vila Paiva, Vila São Geraldo e imóveis localizados próximo ao Parque da cidade, mercado produtor, avenida Rui Barbosa entre outros.  O Grupo Kaza atua com foco em atender seus clientes com excelência, seja em locação, vendas de imóveis prontos, usados ou mesmo nos principais lançamentos da região de São José dos Campos.  Vem você também para o Grupo kaza, excelência em consultoria imobiliária.  As informações contidas neste anúncio foram informadas pelo proprietário (a) do imóvel e possuem seus direitos reservados.. ref. 62683 atualizado em 03/12.",
    "price": 600000.0,
    "price_first": 600000.0,
    "area_ha": 2.0025,
@@ -5697,7 +5697,7 @@
     }
    },
    "first_seen": "2026-12-03T10:40:53+00:00",
-   "last_seen": "2026-12-03T10:40:53+00:00",
+   "last_seen": "2026-12-04T17:24:52+00:00",
    "area_alqueires": null,
    "area_alqueire_tipo": "",
    "distancia_centro_km": 26.2,
@@ -6112,10 +6112,14 @@
  ],
  "new_count": 0,
  "sources": [
-  "sdb_scan"
+  "pgfn",
+  "olx",
+  "chavesnamao",
+  "caixa",
+  "facebook"
  ],
  "warnings": [
-  "sdb_scan: 0 resultados"
+  "caixa: 0 resultados"
  ],
  "secoes": [
   {
