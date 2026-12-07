@@ -499,6 +499,11 @@ sites_alvo:
   # achados em 2026-12-04 (busca web rotina diária), verificados com anúncios reais:
   - imovelruralvida.com.br
   - grupo07brasil.com.br
+  # achados em 2026-12-07 (busca web rotina diária), verificados com anúncios reais:
+  - innovatiosolucoes.com.br
+  - livoimobiliaria.com.br
+  - 012imoveis.com.br
+  - kwvale.com.br
 
 # ---------------------------------------------------------------- orçamentos
 # Limites rígidos, contabilizados em SQLite, para as cotas gratuitas.
