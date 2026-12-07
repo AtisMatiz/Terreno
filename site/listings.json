@@ -1,5 +1,5 @@
 {
- "generated_at": "07/12/2026 às 19:02",
+ "generated_at": "07/12/2026 às 19:03",
  "listings": [
   {
    "key": "0858404401e063cd",
@@ -2365,6 +2365,121 @@
    "secao": "sitios",
    "encerramento": "",
    "is_new": false,
+   "price_drop": null
+  },
+  {
+   "key": "4a908794a4868f70",
+   "source": "brave",
+   "source_id": "",
+   "url": "https://www.2pimoveis.com.br/imovel/2p-imoveis/fa0005",
+   "title": "Fazenda, 411400 m² - Centro - Redenção da Serra/SP • Cód: FA0005",
+   "description": "Venda por R$ 1.900.000,00 Centro - Redenção da Serra/SP • 2 dorm • 411400 m² — Sitio a 4,5 km do asfalto. Ótima localização, nascentes de água, ótima topografia, casa sede com uma cozinha, duas salas, dois quartos com...",
+   "price": 1900000.0,
+   "price_first": 1900000.0,
+   "area_ha": 41.14,
+   "price_per_ha": 46183.76,
+   "municipality": "Redenção da Serra",
+   "uf": "SP",
+   "lat": -23.2803652,
+   "lon": -45.5345747,
+   "image": "https://www.2pimoveis.com.br/__img?src=https%3A%2F%2Flh3.googleusercontent.com%2Fl1yq0hETeXHgE3YfLhAUhkqTzzpwm9KPLmDrb_tU7J5srrdxiQfnDIRkhnUmtQ-YfL_2adAuGHvkxhzGijxqm8HrEC5T1PVL_g%3Dw1024-h768&amp;w=1200&amp;q=70&amp;fmt=jpeg",
+   "posted_at": "",
+   "score": 0.37,
+   "reasons": [
+    "várias nascentes",
+    "casa sede",
+    "R$/ha 46.184 (++)",
+    "⚠ preço R$ 1.900.000 (> R$ 1 milhão)",
+    "⚠ 47.7 km do centro de interesse (-)"
+   ],
+   "dimensoes": {
+    "agua": {
+     "rotulo": "Água",
+     "nota": 0.5,
+     "peso": 30,
+     "provas": [
+      "várias nascentes"
+     ]
+    },
+    "benfeitorias": {
+     "rotulo": "Benfeitorias",
+     "nota": 0.85,
+     "peso": 20,
+     "provas": [
+      "casa sede"
+     ]
+    },
+    "silencio": {
+     "rotulo": "Sossego",
+     "nota": 0.0,
+     "peso": 10,
+     "provas": []
+    },
+    "acessibilidade": {
+     "rotulo": "Acesso e distância",
+     "nota": 0.0,
+     "peso": 15,
+     "provas": []
+    },
+    "aptidao": {
+     "rotulo": "Aptidão agroflorestal e solo",
+     "nota": 0.0,
+     "peso": 10,
+     "provas": []
+    },
+    "regularizacao": {
+     "rotulo": "Documentação",
+     "nota": 0.0,
+     "peso": 10,
+     "provas": []
+    },
+    "topografia": {
+     "rotulo": "Topografia",
+     "nota": 0.0,
+     "peso": 5,
+     "provas": []
+    },
+    "preco_ha": {
+     "rotulo": "Preço por hectare",
+     "nota": 1.0,
+     "peso": 0,
+     "provas": [
+      "R$/ha 46.184 (++)"
+     ],
+     "ajuste": 0.15
+    },
+    "preco_absoluto": {
+     "rotulo": "Preço total",
+     "nota": 0.333,
+     "peso": 0,
+     "provas": [
+      "⚠ preço R$ 1.900.000 (> R$ 1 milhão)"
+     ],
+     "ajuste": -0.05
+    },
+    "proximidade_centro": {
+     "rotulo": "Proximidade do centro",
+     "nota": 0.333,
+     "peso": 0,
+     "provas": [
+      "⚠ 47.7 km do centro de interesse (-)"
+     ],
+     "ajuste": -0.05
+    }
+   },
+   "first_seen": "2026-12-07T22:03:50+00:00",
+   "last_seen": "2026-12-07T22:03:50+00:00",
+   "area_alqueires": null,
+   "area_alqueire_tipo": "",
+   "distancia_centro_km": 47.7,
+   "destaques": "{\"agua\": \"Várias nascentes\", \"benfeitorias\": \"Casa sede\"}",
+   "estrelas": "[\"Múltiplas nascentes\"]",
+   "disponibilidade": "desconhecido",
+   "notificavel": 1,
+   "imagem_analise": "{}",
+   "secao": "sitios",
+   "encerramento": "",
+   "is_new": true,
    "price_drop": null
   },
   {
@@ -5996,26 +6111,11 @@
    "price_drop": null
   }
  ],
- "new_count": 0,
+ "new_count": 1,
  "sources": [
-  "imobiliaria_crawl"
+  "sdb_scan"
  ],
- "warnings": [
-  "arboimoveis.com.br: bloqueado",
-  "focoimoveis.com.br: bloqueado",
-  "geracaoimoveis.com.br: bloqueado",
-  "imobiliariamaciel.com.br: bloqueado",
-  "imovelweb.com.br: bloqueado",
-  "leilaoimovel.com.br: bloqueado",
-  "novafreitas.com.br: bloqueado",
-  "venda-imoveis.caixa.gov.br: bloqueado",
-  "vivareal.com.br: bloqueado",
-  "wimoveis.com.br: bloqueado",
-  "www.olx.com.br: bloqueado",
-  "www.superbid.net: bloqueado",
-  "zapimoveis.com.br: bloqueado",
-  "zukerman.com.br: bloqueado"
- ],
+ "warnings": [],
  "secoes": [
   {
    "id": "sitios",
