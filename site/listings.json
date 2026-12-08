@@ -1,5 +1,5 @@
 {
- "generated_at": "08/12/2026 às 17:53",
+ "generated_at": "08/12/2026 às 17:56",
  "listings": [
   {
    "key": "0858404401e063cd",
@@ -6403,7 +6403,7 @@
    "imagem_analise": "{}",
    "secao": "chacaras",
    "encerramento": "",
-   "is_new": true,
+   "is_new": false,
    "price_drop": null
   },
   {
@@ -6468,16 +6468,16 @@
    "price_drop": null
   }
  ],
- "new_count": 1,
+ "new_count": 0,
  "sources": [
-  "pgfn",
-  "olx",
-  "chavesnamao",
-  "caixa",
-  "facebook"
+  "leilao"
  ],
  "warnings": [
-  "caixa: 0 resultados"
+  "leilaoonline.net: bloqueado",
+  "milanleiloes.com.br: bloqueado",
+  "www.leilaoimovel.com.br: bloqueado",
+  "www.portalzuk.com.br: bloqueado",
+  "www.superbid.net: bloqueado"
  ],
  "secoes": [
   {
