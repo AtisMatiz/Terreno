@@ -501,6 +501,13 @@ sites_alvo:
   - grupo07brasil.com.br
   # achados em 2026-12-08 (busca web rotina diária), verificados com anúncios reais:
   - loft.com.br
+  # achados em 2026-12-10 (busca web rotina diária), verificados com anúncios reais:
+  - zasimoveis.com.br
+  - elciofazendas.com.br
+  - imobiliariapoio.com.br
+  - cristianodutra.com.br
+  - imobiliariapinhal.com.br
+  - enricoguilhermeimoveis.com.br
 
 # ---------------------------------------------------------------- orçamentos
 # Limites rígidos, contabilizados em SQLite, para as cotas gratuitas.
