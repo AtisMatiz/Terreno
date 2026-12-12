@@ -1,5 +1,5 @@
 {
- "generated_at": "11/12/2026 às 22:43",
+ "generated_at": "11/12/2026 às 22:56",
  "listings": [
   {
    "key": "0858404401e063cd",
@@ -3805,6 +3805,123 @@
    "price_drop": null
   },
   {
+   "key": "e601c475b4241f0a",
+   "source": "olx",
+   "source_id": "1434717118",
+   "url": "https://sp.olx.com.br/vale-do-paraiba-e-litoral-norte/terrenos/baixou-o-preco-linda-chacara-sitio-ha-13-km-campos-do-jordao-em-sao-bento-do-sapucai-1434717118",
+   "title": "Baixou o preço/  Linda chácara / Sitio há 13 km Campos do Jordão em São Bento  do Sapucaí ",
+   "description": "Vendo linda chácara / sítio com 2 casas , próxima do asfalto, há 13 km de Campos do Jordão, área total 36.000m2, com lagos , nascentes, com registro definitivo no cartório de imóveis aceita financiamento.",
+   "price": 1200000.0,
+   "price_first": 1200000.0,
+   "area_ha": 3.6,
+   "price_per_ha": 333333.33,
+   "municipality": "São Bento do Sapucaí",
+   "uf": "SP",
+   "lat": -22.6884605,
+   "lon": -45.7329767,
+   "image": "https://img.olx.com.br/images/93/932537235057989.jpg",
+   "posted_at": "",
+   "score": 0.305,
+   "reasons": [
+    "lago/açude",
+    "várias nascentes",
+    "mais de uma casa",
+    "⚠ R$/ha 333.333 (--)",
+    "⚠ preço R$ 1.200.000 (> R$ 1 milhão)",
+    "em São Bento do Sapucaí (zona melhor)"
+   ],
+   "dimensoes": {
+    "agua": {
+     "rotulo": "Água",
+     "nota": 0.75,
+     "peso": 30,
+     "provas": [
+      "lago/açude",
+      "várias nascentes"
+     ]
+    },
+    "benfeitorias": {
+     "rotulo": "Benfeitorias",
+     "nota": 0.9,
+     "peso": 20,
+     "provas": [
+      "mais de uma casa"
+     ]
+    },
+    "silencio": {
+     "rotulo": "Sossego",
+     "nota": 0.0,
+     "peso": 10,
+     "provas": []
+    },
+    "acessibilidade": {
+     "rotulo": "Acesso e distância",
+     "nota": 0.0,
+     "peso": 15,
+     "provas": []
+    },
+    "aptidao": {
+     "rotulo": "Aptidão agroflorestal e solo",
+     "nota": 0.0,
+     "peso": 10,
+     "provas": []
+    },
+    "regularizacao": {
+     "rotulo": "Documentação",
+     "nota": 0.0,
+     "peso": 10,
+     "provas": []
+    },
+    "topografia": {
+     "rotulo": "Topografia",
+     "nota": 0.0,
+     "peso": 5,
+     "provas": []
+    },
+    "preco_ha": {
+     "rotulo": "Preço por hectare",
+     "nota": 0.0,
+     "peso": 0,
+     "provas": [
+      "⚠ R$/ha 333.333 (--)"
+     ],
+     "ajuste": -0.15
+    },
+    "preco_absoluto": {
+     "rotulo": "Preço total",
+     "nota": 0.333,
+     "peso": 0,
+     "provas": [
+      "⚠ preço R$ 1.200.000 (> R$ 1 milhão)"
+     ],
+     "ajuste": -0.05
+    },
+    "proximidade_centro": {
+     "rotulo": "Proximidade do centro",
+     "nota": 0.92,
+     "peso": 0,
+     "provas": [
+      "em São Bento do Sapucaí (zona melhor)"
+     ],
+     "ajuste": 0.1
+    }
+   },
+   "first_seen": "2026-12-12T01:56:55+00:00",
+   "last_seen": "2026-12-12T01:56:55+00:00",
+   "area_alqueires": null,
+   "area_alqueire_tipo": "",
+   "distancia_centro_km": 31.6,
+   "destaques": "{\"agua\": \"Lago/açude + várias nascentes\", \"benfeitorias\": \"Mais de uma casa\"}",
+   "estrelas": "[\"Múltiplas nascentes\"]",
+   "disponibilidade": "desconhecido",
+   "notificavel": 0,
+   "imagem_analise": "{}",
+   "secao": "sitios",
+   "encerramento": "",
+   "is_new": true,
+   "price_drop": null
+  },
+  {
    "key": "fc2174a8984318af",
    "source": "olx",
    "source_id": "1543909988",
@@ -5957,7 +6074,7 @@
    "source_id": "19113272",
    "url": "https://www.chavesnamao.com.br/imovel/fazenda-a-venda-com-garagem-sp-sao-jose-dos-campos-turvo-20025m2-RS600000/id-19113272/",
    "title": "Chácara Rural - Bairro do Turvo - 2 Dormitórios - 20.025m².",
-   "description": "Chácara Rural - Bairro do Turvo - 2 Dormitórios - 20.025m².  Esta chácara está localizada no bairro do turvo, possui fácil acesso as principais vias da cidade.  Conheças as principais vias características desta Chácara:  - 20.025m² Área do terreno - 2 Dormitórios Amplos - Sala Ampla c/ Lareira a lenha - Cozinha Independente - Fogão a Lenha  - 1 Banheiro Bem Amplo - Área de serviços - Internet Fibra da Vivo - Churrasqueira  Diferenciais Exclusivos:  - Espaço para vinte vagas de garagem - Pé de Acerola - Pé de Goiaba - 2 Canil - 1 Lago com peixes Tilápia, Dourado, algumas espécies. - Documentação de Imóvel Rural Cadastrado pelo Incra  - Escritura em ordem  Que tal agendar uma visita e conhecer este imóvel hoje mesmo ?  Também temos imóveis no Alto da Ponte, Altos da Vila Paiva, Bairro dos Ferreiras, Buquirinha, Caetê, Centro de SJCampos, Colinas do Parahyba, São Geraldo, Residencial Nova Cristina, Espelho D`agua, Mantiqueira, Jardim Altos de Santana, Jardim Boa Vista, Jardim Jaci, Jardim Maringá, Jardim Telespark, São Francisco Xavier, Vila César, Vila Letônia, Vila Machado, Vila Paiva, Vila São Geraldo e imóveis localizados próximo ao Parque da cidade, mercado produtor, avenida Rui Barbosa entre outros.  O Grupo Kaza atua com foco em atender seus clientes com excelência, seja em locação, vendas de imóveis prontos, usados ou mesmo nos principais lançamentos da região de São José dos Campos.  Vem você também para o Grupo kaza, excelência em consultoria imobiliária.  As informações contidas neste anúncio foram informadas pelo proprietário (a) do imóvel e possuem seus direitos reservados.. ref. 62683 atualizado em 09/12.",
+   "description": "Chácara Rural - Bairro do Turvo - 2 Dormitórios - 20.025m².  Esta chácara está localizada no bairro do turvo, possui fácil acesso as principais vias da cidade.  Conheças as principais vias características desta Chácara:  - 20.025m² Área do terreno - 2 Dormitórios Amplos - Sala Ampla c/ Lareira a lenha - Cozinha Independente - Fogão a Lenha  - 1 Banheiro Bem Amplo - Área de serviços - Internet Fibra da Vivo - Churrasqueira  Diferenciais Exclusivos:  - Espaço para vinte vagas de garagem - Pé de Acerola - Pé de Goiaba - 2 Canil - 1 Lago com peixes Tilápia, Dourado, algumas espécies. - Documentação de Imóvel Rural Cadastrado pelo Incra  - Escritura em ordem  Que tal agendar uma visita e conhecer este imóvel hoje mesmo ?  Também temos imóveis no Alto da Ponte, Altos da Vila Paiva, Bairro dos Ferreiras, Buquirinha, Caetê, Centro de SJCampos, Colinas do Parahyba, São Geraldo, Residencial Nova Cristina, Espelho D`agua, Mantiqueira, Jardim Altos de Santana, Jardim Boa Vista, Jardim Jaci, Jardim Maringá, Jardim Telespark, São Francisco Xavier, Vila César, Vila Letônia, Vila Machado, Vila Paiva, Vila São Geraldo e imóveis localizados próximo ao Parque da cidade, mercado produtor, avenida Rui Barbosa entre outros.  O Grupo Kaza atua com foco em atender seus clientes com excelência, seja em locação, vendas de imóveis prontos, usados ou mesmo nos principais lançamentos da região de São José dos Campos.  Vem você também para o Grupo kaza, excelência em consultoria imobiliária.  As informações contidas neste anúncio foram informadas pelo proprietário (a) do imóvel e possuem seus direitos reservados.. ref. 62683 atualizado em 10/12.",
    "price": 600000.0,
    "price_first": 600000.0,
    "area_ha": 2.0025,
@@ -6061,7 +6178,7 @@
     }
    },
    "first_seen": "2026-12-03T10:40:53+00:00",
-   "last_seen": "2026-12-11T02:02:09+00:00",
+   "last_seen": "2026-12-12T01:56:55+00:00",
    "area_alqueires": null,
    "area_alqueire_tipo": "",
    "distancia_centro_km": 26.2,
@@ -6584,12 +6701,16 @@
    "price_drop": null
   }
  ],
- "new_count": 0,
+ "new_count": 1,
  "sources": [
-  "sdb_scan"
+  "pgfn",
+  "olx",
+  "chavesnamao",
+  "caixa",
+  "facebook"
  ],
  "warnings": [
-  "sdb_scan: 0 resultados"
+  "caixa: 0 resultados"
  ],
  "secoes": [
   {
