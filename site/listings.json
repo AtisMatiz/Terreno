@@ -1,5 +1,5 @@
 {
- "generated_at": "12/12/2026 às 21:16",
+ "generated_at": "12/12/2026 às 21:34",
  "listings": [
   {
    "key": "0858404401e063cd",
@@ -1626,6 +1626,132 @@
    "secao": "sitios",
    "encerramento": "",
    "is_new": false,
+   "price_drop": null
+  },
+  {
+   "key": "5508278387f7ad5e",
+   "source": "olx",
+   "source_id": "1534526959",
+   "url": "https://mg.olx.com.br/regiao-de-pocos-de-caldas-e-varginha/terrenos/fazenda-sitio-chacara-para-venda-com-30000-metros-quadrados-com-3-quartos-1534526959",
+   "title": "Fazenda/Sítio/Chácara para venda com 30000 metros quadrados com 3 quartos",
+   "description": "Código do anúncio: 1F783A3D<br><br>Terreno Rural com Casa e Vista Panorâmica da Serra da Mantiqueira  32.000 m² em Consolação/Gonçalves-MG<br> LOCALIZAÇÃO ESTRATÉGICA<br>32.000 m² (3,2 hectares) com casa de 100 m² já construída, em uma das regiões mais valorizadas do sul de Minas Gerais  a Serra da Mantiqueira. Apenas 7 km de Consolação-MG e 13 km de Gonçalves-MG, você tem o equilíbrio perfeito entre a tranquilidade do campo e a proximidade com cidades turísticas movimentadas, com comércio, restaurantes e infraestrutura completa.<br><br>Gonçalves é famosa por suas cachoeiras (Cachoeira do Sossego, do Simão, da Fumaça), trilhas e gastronomia de montanha. A demanda por hospedagem e imóveis rurais na região só cresce  valorização consistente o ano inteiro.<br><br> O QUE VOCÊ ENCONTRA<br>Casa de 100 m² no terreno  ideal para reforma personalizada ou, se preferir, demolição para construir o projeto dos seus sonhos do zero. Com 3,2 hectares de espaço, você tem liberdade total para planejar a residência definitiva sem se preocupar com limite de área.<br><br>Infraestrutura completa já instalada:<br> Energia elétrica  ligação ativa<br> Água  nascente no local, independência total da rede pública<br> Sinal de celular  conectividade total, perfeita para home office<br> Acesso  estrada rural em boas condições, a poucos km de ruas asfaltadas.<br><br> POR QUE É UMA OPORTUNIDADE ÚNICA?<br>Diferente de um terreno vazio, aqui você chega e já tem casa, luz e água. Não são meses de obra e milhares de reais em infraestrutura básica antes de desfrutar do espaço.<br><br>Versatilidade de uso com 3,2 hectares:<br>Casa de campo / fim de semana com espaço de sobra para lazer, horta, pomar e criação de animais.<br>Pousada rural ou glamping  a região de Gonçalves é destino turístico forte o ano inteiro.<br>Retiro ecológico / espaço para eventos ao ar livre<br>Produção rural  pasto já formado, ideal para pecuária de pequeno porte ou agricultura orgânica.<br>Demolir a casa atual e construir o pr",
+   "price": 500000.0,
+   "price_first": 500000.0,
+   "area_ha": 3.0,
+   "price_per_ha": 166666.67,
+   "municipality": "Consolação",
+   "uf": "MG",
+   "lat": -22.551389,
+   "lon": -45.921111,
+   "image": "https://img.olx.com.br/images/54/543678811298180.jpg",
+   "posted_at": "",
+   "score": 0.442,
+   "reasons": [
+    "nascente",
+    "cachoeira",
+    "casa",
+    "energia",
+    "sossegado",
+    "tranquilo",
+    "manejo regenerativo",
+    "frutíferas",
+    "⚠ R$/ha 166.667 (-)",
+    "em Consolação (zona melhor)"
+   ],
+   "dimensoes": {
+    "agua": {
+     "rotulo": "Água",
+     "nota": 0.575,
+     "peso": 30,
+     "provas": [
+      "nascente",
+      "cachoeira"
+     ]
+    },
+    "benfeitorias": {
+     "rotulo": "Benfeitorias",
+     "nota": 0.53,
+     "peso": 20,
+     "provas": [
+      "casa",
+      "energia"
+     ]
+    },
+    "silencio": {
+     "rotulo": "Sossego",
+     "nota": 0.78,
+     "peso": 10,
+     "provas": [
+      "sossegado",
+      "tranquilo"
+     ]
+    },
+    "acessibilidade": {
+     "rotulo": "Acesso e distância",
+     "nota": 0.0,
+     "peso": 15,
+     "provas": []
+    },
+    "aptidao": {
+     "rotulo": "Aptidão agroflorestal e solo",
+     "nota": 0.65,
+     "peso": 10,
+     "provas": [
+      "manejo regenerativo",
+      "frutíferas"
+     ]
+    },
+    "regularizacao": {
+     "rotulo": "Documentação",
+     "nota": 0.0,
+     "peso": 10,
+     "provas": []
+    },
+    "topografia": {
+     "rotulo": "Topografia",
+     "nota": 0.0,
+     "peso": 5,
+     "provas": []
+    },
+    "preco_ha": {
+     "rotulo": "Preço por hectare",
+     "nota": 0.233,
+     "peso": 0,
+     "provas": [
+      "⚠ R$/ha 166.667 (-)"
+     ],
+     "ajuste": -0.08
+    },
+    "preco_absoluto": {
+     "rotulo": "Preço total",
+     "nota": 0.5,
+     "peso": 0,
+     "provas": [],
+     "ajuste": 0.0
+    },
+    "proximidade_centro": {
+     "rotulo": "Proximidade do centro",
+     "nota": 0.92,
+     "peso": 0,
+     "provas": [
+      "em Consolação (zona melhor)"
+     ],
+     "ajuste": 0.1
+    }
+   },
+   "first_seen": "2026-12-13T00:34:19+00:00",
+   "last_seen": "2026-12-13T00:34:19+00:00",
+   "area_alqueires": null,
+   "area_alqueire_tipo": "",
+   "distancia_centro_km": 45.7,
+   "destaques": "{\"agua\": \"Nascente + cachoeira\", \"benfeitorias\": \"Casa + energia\", \"solo\": \"Manejo regenerativo + frutíferas\"}",
+   "estrelas": "[\"Cachoeira\"]",
+   "disponibilidade": "desconhecido",
+   "notificavel": 0,
+   "imagem_analise": "{}",
+   "secao": "sitios",
+   "encerramento": "",
+   "is_new": true,
    "price_drop": null
   },
   {
@@ -6074,7 +6200,7 @@
    "source_id": "19113272",
    "url": "https://www.chavesnamao.com.br/imovel/fazenda-a-venda-com-garagem-sp-sao-jose-dos-campos-turvo-20025m2-RS600000/id-19113272/",
    "title": "Chácara Rural - Bairro do Turvo - 2 Dormitórios - 20.025m².",
-   "description": "Chácara Rural - Bairro do Turvo - 2 Dormitórios - 20.025m².  Esta chácara está localizada no bairro do turvo, possui fácil acesso as principais vias da cidade.  Conheças as principais vias características desta Chácara:  - 20.025m² Área do terreno - 2 Dormitórios Amplos - Sala Ampla c/ Lareira a lenha - Cozinha Independente - Fogão a Lenha  - 1 Banheiro Bem Amplo - Área de serviços - Internet Fibra da Vivo - Churrasqueira  Diferenciais Exclusivos:  - Espaço para vinte vagas de garagem - Pé de Acerola - Pé de Goiaba - 2 Canil - 1 Lago com peixes Tilápia, Dourado, algumas espécies. - Documentação de Imóvel Rural Cadastrado pelo Incra  - Escritura em ordem  Que tal agendar uma visita e conhecer este imóvel hoje mesmo ?  Também temos imóveis no Alto da Ponte, Altos da Vila Paiva, Bairro dos Ferreiras, Buquirinha, Caetê, Centro de SJCampos, Colinas do Parahyba, São Geraldo, Residencial Nova Cristina, Espelho D`agua, Mantiqueira, Jardim Altos de Santana, Jardim Boa Vista, Jardim Jaci, Jardim Maringá, Jardim Telespark, São Francisco Xavier, Vila César, Vila Letônia, Vila Machado, Vila Paiva, Vila São Geraldo e imóveis localizados próximo ao Parque da cidade, mercado produtor, avenida Rui Barbosa entre outros.  O Grupo Kaza atua com foco em atender seus clientes com excelência, seja em locação, vendas de imóveis prontos, usados ou mesmo nos principais lançamentos da região de São José dos Campos.  Vem você também para o Grupo kaza, excelência em consultoria imobiliária.  As informações contidas neste anúncio foram informadas pelo proprietário (a) do imóvel e possuem seus direitos reservados.. ref. 62683 atualizado em 10/12.",
+   "description": "Chácara Rural - Bairro do Turvo - 2 Dormitórios - 20.025m².  Esta chácara está localizada no bairro do turvo, possui fácil acesso as principais vias da cidade.  Conheças as principais vias características desta Chácara:  - 20.025m² Área do terreno - 2 Dormitórios Amplos - Sala Ampla c/ Lareira a lenha - Cozinha Independente - Fogão a Lenha  - 1 Banheiro Bem Amplo - Área de serviços - Internet Fibra da Vivo - Churrasqueira  Diferenciais Exclusivos:  - Espaço para vinte vagas de garagem - Pé de Acerola - Pé de Goiaba - 2 Canil - 1 Lago com peixes Tilápia, Dourado, algumas espécies. - Documentação de Imóvel Rural Cadastrado pelo Incra  - Escritura em ordem  Que tal agendar uma visita e conhecer este imóvel hoje mesmo ?  Também temos imóveis no Alto da Ponte, Altos da Vila Paiva, Bairro dos Ferreiras, Buquirinha, Caetê, Centro de SJCampos, Colinas do Parahyba, São Geraldo, Residencial Nova Cristina, Espelho D`agua, Mantiqueira, Jardim Altos de Santana, Jardim Boa Vista, Jardim Jaci, Jardim Maringá, Jardim Telespark, São Francisco Xavier, Vila César, Vila Letônia, Vila Machado, Vila Paiva, Vila São Geraldo e imóveis localizados próximo ao Parque da cidade, mercado produtor, avenida Rui Barbosa entre outros.  O Grupo Kaza atua com foco em atender seus clientes com excelência, seja em locação, vendas de imóveis prontos, usados ou mesmo nos principais lançamentos da região de São José dos Campos.  Vem você também para o Grupo kaza, excelência em consultoria imobiliária.  As informações contidas neste anúncio foram informadas pelo proprietário (a) do imóvel e possuem seus direitos reservados.. ref. 62683 atualizado em 12/12.",
    "price": 600000.0,
    "price_first": 600000.0,
    "area_ha": 2.0025,
@@ -6178,7 +6304,7 @@
     }
    },
    "first_seen": "2026-12-03T10:40:53+00:00",
-   "last_seen": "2026-12-12T01:56:55+00:00",
+   "last_seen": "2026-12-13T00:34:19+00:00",
    "area_alqueires": null,
    "area_alqueire_tipo": "",
    "distancia_centro_km": 26.2,
@@ -6701,24 +6827,17 @@
    "price_drop": null
   }
  ],
- "new_count": 0,
+ "new_count": 1,
  "sources": [
-  "imobiliaria_crawl"
+  "pgfn",
+  "olx",
+  "chavesnamao",
+  "caixa",
+  "facebook"
  ],
  "warnings": [
-  "arboimoveis.com.br: bloqueado",
-  "focoimoveis.com.br: bloqueado",
-  "geracaoimoveis.com.br: bloqueado",
-  "imobiliariamaciel.com.br: bloqueado",
-  "imovelweb.com.br: bloqueado",
-  "leilaoimovel.com.br: bloqueado",
-  "novafreitas.com.br: bloqueado",
-  "venda-imoveis.caixa.gov.br: bloqueado",
-  "vivareal.com.br: bloqueado",
-  "wimoveis.com.br: bloqueado",
-  "www.superbid.net: bloqueado",
-  "zapimoveis.com.br: bloqueado",
-  "zukerman.com.br: bloqueado"
+  "caixa: 0 resultados",
+  "www.olx.com.br: bloqueado"
  ],
  "secoes": [
   {
