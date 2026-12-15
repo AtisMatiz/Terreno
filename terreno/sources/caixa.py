@@ -131,6 +131,21 @@ def _baixar(uf: str) -> str | None:
     if _parece_csv(texto):
         return texto
 
+    # Since 2026-12 the Radware wall also refuses curl_cffi from the runner
+    # (HTTP 403) -- 0 lots every day. Last resort: the paid unblocker. It is
+    # called with its provider already resolved, which skips the shared
+    # per-run cap (OLX spends all 15 before this source runs); this source
+    # needs at most a handful of requests (one per state).
+    prov = http._unblocker_ativo()
+    if prov is not None:
+        alt = http._via_unblocker(url, None, None, 100, False, motivo="Radware", prov=prov)
+        if alt is not None:
+            texto = alt.content.decode("latin-1", errors="replace")
+            if _parece_csv(texto):
+                log.info("caixa %s: liberado via desbloqueador", uf)
+                return texto
+        log.warning("caixa %s: nem o desbloqueador passou", uf)
+
     log.warning("caixa %s: bloqueado por CAPTCHA (Radware) em todos os transportes", uf)
     return None
 
