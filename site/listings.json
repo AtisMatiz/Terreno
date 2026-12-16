@@ -1,5 +1,5 @@
 {
- "generated_at": "16/12/2026 às 01:23",
+ "generated_at": "16/12/2026 às 16:13",
  "listings": [
   {
    "key": "0858404401e063cd",
@@ -3454,124 +3454,6 @@
    "price_drop": null
   },
   {
-   "key": "88aa6e6cb335133f",
-   "source": "imobiliaria_crawl",
-   "source_id": "",
-   "url": "https://www.palermodecastro.com.br/1913/imoveis/venda-sitio-3-quartos-souzas-monteiro-lobato-sp",
-   "title": "Sítio em Monteiro Lobato!!!",
-   "description": "Perfeito, olha lá a versão atualizada: Sítio à venda em Monteiro Lobato, com2,8 alqueires, várias nascentes, mata nativa preservada e fácil acesso. Casa com 3 dormitórios, galinheiro e espaço para plantio, ótimo para quem busca qualidade de vida e contato com a natureza. Valor R$ 1.200.000. Aceita permuta por imóvel de menor valor em São José dos Campos e estuda proposta. Uma ótima oportunidade para morar bem ou investir.",
-   "price": 1200000.0,
-   "price_first": 1200000.0,
-   "area_ha": null,
-   "price_per_ha": null,
-   "municipality": "",
-   "uf": "",
-   "lat": null,
-   "lon": null,
-   "image": "https://www.palermodecastro.com.br/admin/imovel/mini/20260831T1924500300-780135393.jpg",
-   "posted_at": "",
-   "score": 0.338,
-   "reasons": [
-    "várias nascentes",
-    "casa",
-    "reservado",
-    "bom acesso",
-    "mata nativa",
-    "⚠ preço R$ 1.200.000 (> R$ 1 milhão)"
-   ],
-   "dimensoes": {
-    "agua": {
-     "rotulo": "Água",
-     "nota": 0.5,
-     "peso": 30,
-     "provas": [
-      "várias nascentes"
-     ]
-    },
-    "benfeitorias": {
-     "rotulo": "Benfeitorias",
-     "nota": 0.35,
-     "peso": 20,
-     "provas": [
-      "casa"
-     ]
-    },
-    "silencio": {
-     "rotulo": "Sossego",
-     "nota": 0.3,
-     "peso": 10,
-     "provas": [
-      "reservado"
-     ]
-    },
-    "acessibilidade": {
-     "rotulo": "Acesso e distância",
-     "nota": 0.35,
-     "peso": 15,
-     "provas": [
-      "bom acesso"
-     ]
-    },
-    "aptidao": {
-     "rotulo": "Aptidão agroflorestal e solo",
-     "nota": 0.85,
-     "peso": 10,
-     "provas": [
-      "mata nativa"
-     ]
-    },
-    "regularizacao": {
-     "rotulo": "Documentação",
-     "nota": 0.0,
-     "peso": 10,
-     "provas": []
-    },
-    "topografia": {
-     "rotulo": "Topografia",
-     "nota": 0.0,
-     "peso": 5,
-     "provas": []
-    },
-    "preco_ha": {
-     "rotulo": "Preço por hectare",
-     "nota": 0.5,
-     "peso": 0,
-     "provas": [],
-     "ajuste": 0.0
-    },
-    "preco_absoluto": {
-     "rotulo": "Preço total",
-     "nota": 0.333,
-     "peso": 0,
-     "provas": [
-      "⚠ preço R$ 1.200.000 (> R$ 1 milhão)"
-     ],
-     "ajuste": -0.05
-    },
-    "proximidade_centro": {
-     "rotulo": "Proximidade do centro",
-     "nota": 0.5,
-     "peso": 0,
-     "provas": [],
-     "ajuste": 0.0
-    }
-   },
-   "first_seen": "2026-09-17T13:36:57+00:00",
-   "last_seen": "2026-09-17T13:36:57+00:00",
-   "area_alqueires": 2.8,
-   "area_alqueire_tipo": "",
-   "distancia_centro_km": null,
-   "destaques": "{\"agua\": \"Várias nascentes\", \"benfeitorias\": \"Casa\", \"acesso\": \"Bom acesso\", \"solo\": \"Mata nativa\"}",
-   "estrelas": "[\"Múltiplas nascentes\", \"Mata nativa preservada\"]",
-   "disponibilidade": "desconhecido",
-   "notificavel": 1,
-   "imagem_analise": "{}",
-   "secao": "sitios",
-   "encerramento": "",
-   "is_new": false,
-   "price_drop": null
-  },
-  {
    "key": "da5c81442859a828",
    "source": "imobiliaria_crawl",
    "source_id": "",
@@ -5747,124 +5629,6 @@
    "price_drop": null
   },
   {
-   "key": "8367960414ca38c4",
-   "source": "imobiliaria_crawl",
-   "source_id": "",
-   "url": "https://www.rachidimoveis.com.br/304/imoveis/venda-sitio-2-quartos-bairro-do-sitio-sao-bento-do-sapucai-sp",
-   "title": "EXCELENTE SÍTIO EM SÃO BENTO DO SAPUCAÍ - SP",
-   "description": "*Vende-se sítio em São Bento do Sapucaí, SP, com vista panorâmica para a famosa \"Pedra do Baú\", com pastagem em brachiaria, currural completo com embarcador, plantação de capim, casa sede, nascente, etc...*Metragem: 04 alqueires.*Valor: R$ 2.000.000,00.Reserve sua visita!!!(12) 996197724.",
-   "price": 2000000.0,
-   "price_first": 2000000.0,
-   "area_ha": 9.68,
-   "price_per_ha": 206611.57,
-   "municipality": "São Bento do Sapucaí",
-   "uf": "SP",
-   "lat": -22.6884605,
-   "lon": -45.7329767,
-   "image": "https://www.rachidimoveis.com.br/admin/imovel/mini/20230718T1500200300-81720811.jpg",
-   "posted_at": "",
-   "score": 0.203,
-   "reasons": [
-    "nascente",
-    "casa sede",
-    "pasto formado",
-    "⚠ R$/ha 206.612 (--)",
-    "⚠ preço R$ 2.000.000 (> R$ 1 milhão)",
-    "em São Bento do Sapucaí (zona melhor)"
-   ],
-   "dimensoes": {
-    "agua": {
-     "rotulo": "Água",
-     "nota": 0.375,
-     "peso": 30,
-     "provas": [
-      "nascente"
-     ]
-    },
-    "benfeitorias": {
-     "rotulo": "Benfeitorias",
-     "nota": 0.85,
-     "peso": 20,
-     "provas": [
-      "casa sede"
-     ]
-    },
-    "silencio": {
-     "rotulo": "Sossego",
-     "nota": 0.0,
-     "peso": 10,
-     "provas": []
-    },
-    "acessibilidade": {
-     "rotulo": "Acesso e distância",
-     "nota": 0.0,
-     "peso": 15,
-     "provas": []
-    },
-    "aptidao": {
-     "rotulo": "Aptidão agroflorestal e solo",
-     "nota": 0.2,
-     "peso": 10,
-     "provas": [
-      "pasto formado"
-     ]
-    },
-    "regularizacao": {
-     "rotulo": "Documentação",
-     "nota": 0.0,
-     "peso": 10,
-     "provas": []
-    },
-    "topografia": {
-     "rotulo": "Topografia",
-     "nota": 0.0,
-     "peso": 5,
-     "provas": []
-    },
-    "preco_ha": {
-     "rotulo": "Preço por hectare",
-     "nota": 0.0,
-     "peso": 0,
-     "provas": [
-      "⚠ R$/ha 206.612 (--)"
-     ],
-     "ajuste": -0.15
-    },
-    "preco_absoluto": {
-     "rotulo": "Preço total",
-     "nota": 0.333,
-     "peso": 0,
-     "provas": [
-      "⚠ preço R$ 2.000.000 (> R$ 1 milhão)"
-     ],
-     "ajuste": -0.05
-    },
-    "proximidade_centro": {
-     "rotulo": "Proximidade do centro",
-     "nota": 0.92,
-     "peso": 0,
-     "provas": [
-      "em São Bento do Sapucaí (zona melhor)"
-     ],
-     "ajuste": 0.1
-    }
-   },
-   "first_seen": "2026-09-17T13:36:57+00:00",
-   "last_seen": "2026-09-17T13:36:57+00:00",
-   "area_alqueires": null,
-   "area_alqueire_tipo": "",
-   "distancia_centro_km": 31.6,
-   "destaques": "{\"agua\": \"Nascente\", \"benfeitorias\": \"Casa sede\", \"solo\": \"Pasto formado\"}",
-   "estrelas": "[]",
-   "disponibilidade": "desconhecido",
-   "notificavel": 0,
-   "imagem_analise": "{}",
-   "secao": "sitios",
-   "encerramento": "",
-   "is_new": false,
-   "price_drop": null
-  },
-  {
    "key": "b1038e32b954d34a",
    "source": "imobiliaria_crawl",
    "source_id": "",
@@ -6712,14 +6476,22 @@
  ],
  "new_count": 0,
  "sources": [
-  "leilao"
+  "imobiliaria_crawl"
  ],
  "warnings": [
-  "leilaoonline.net: bloqueado",
-  "milanleiloes.com.br: bloqueado",
-  "www.leilaoimovel.com.br: bloqueado",
-  "www.portalzuk.com.br: bloqueado",
-  "www.superbid.net: bloqueado"
+  "arboimoveis.com.br: bloqueado",
+  "focoimoveis.com.br: bloqueado",
+  "geracaoimoveis.com.br: bloqueado",
+  "imobiliariamaciel.com.br: bloqueado",
+  "imovelweb.com.br: bloqueado",
+  "leilaoimovel.com.br: bloqueado",
+  "novafreitas.com.br: bloqueado",
+  "superbid.net: bloqueado",
+  "venda-imoveis.caixa.gov.br: bloqueado",
+  "vivareal.com.br: bloqueado",
+  "wimoveis.com.br: bloqueado",
+  "zapimoveis.com.br: bloqueado",
+  "zukerman.com.br: bloqueado"
  ],
  "secoes": [
   {
