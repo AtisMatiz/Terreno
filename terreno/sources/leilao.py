@@ -46,8 +46,9 @@ BRT = timezone(timedelta(hours=-3))
 NAME = "leilao"
 LEILOES_PATH = ROOT / "data" / "leiloes.yaml"
 
-# Municípios do perímetro que ficam em Minas (o resto é SP); só serve para
-# montar a URL por cidade dos sites que têm página por município.
+# Municípios do perímetro que ficam em Minas ou no Rio (o resto fica no primeiro
+# estado dos critérios); só serve para montar a URL por cidade dos sites que têm
+# página por município.
 _RJ = {"paraty"}
 _MG = {fold(m) for m in (
     "Paraisópolis", "Consolação", "Gonçalves", "Sapucaí-Mirim", "Brazópolis",
@@ -81,12 +82,12 @@ def _slug(nome: str) -> str:
     return re.sub(r"[^a-z0-9]+", "-", fold(nome)).strip("-")
 
 
-def _paginas(site: dict, municipios: list[str]) -> list[str]:
+def _paginas(site: dict, municipios: list[str], uf_padrao: str = "SP") -> list[str]:
     paginas = list(site.get("paginas") or [])
     modelo = site.get("paginas_por_municipio")
     if modelo:
         for m in municipios:
-            uf = "mg" if fold(m) in _MG else "rj" if fold(m) in _RJ else "sp"
+            uf = "mg" if fold(m) in _MG else "rj" if fold(m) in _RJ else uf_padrao.lower()
             paginas.append(modelo.format(slug=_slug(m), uf=uf, UF=uf.upper(),
                                          municipio=m, municipio_url=quote(m)))
     # `paginar: {param: pagina, ate: 6}` -> each seed page also as ?pagina=2..6
@@ -119,11 +120,12 @@ def _links(base: str, html: str, host: str) -> list[str]:
     return list(vistos)
 
 
-def candidatos(site: dict, municipios: list[str], *, maximo: int, timeout: int) -> list[str]:
+def candidatos(site: dict, municipios: list[str], *, maximo: int, timeout: int,
+               uf_padrao: str = "SP") -> list[str]:
     host = site["host"]
     padrao = re.compile(site["padrao_anuncio"]) if site.get("padrao_anuncio") else None
     achados: dict[str, None] = {}
-    for pagina in _paginas(site, municipios):
+    for pagina in _paginas(site, municipios, uf_padrao):
         resp = http.get(pagina, timeout=timeout, retries=1)
         if resp is None:
             continue
@@ -213,10 +215,10 @@ def preco_do_lance(texto: str) -> float | None:
 
 
 def fetch_site(site: dict, municipios: list[str], *, budgets: dict,
-               ja_vistos: frozenset[str]) -> tuple[list[Listing], int]:
+               ja_vistos: frozenset[str], uf_padrao: str = "SP") -> tuple[list[Listing], int]:
     maximo = int(budgets.get("leilao_max_candidatos", 60))
     timeout = int(budgets.get("leilao_timeout_pagina_s", 25))
-    urls = candidatos(site, municipios, maximo=maximo, timeout=timeout)
+    urls = candidatos(site, municipios, maximo=maximo, timeout=timeout, uf_padrao=uf_padrao)
     out: list[Listing] = []
     for url in urls:
         # No `ja_vistos` skip, unlike the other crawlers: an auction lot changes
@@ -249,9 +251,11 @@ def fetch(criteria, store, budgets) -> list[Listing]:
         log.info("leilao: nenhum site ativo em %s", LEILOES_PATH.name)
         return []
     municipios: list[str] = []
+    uf_padrao = "SP"
     for _, crit in criteria.secoes():
         if crit.finalidade == "leilao":
             municipios = crit.municipalities
+            uf_padrao = (crit.states or [uf_padrao])[0]
     ja_vistos = frozenset(store.seen_urls())
     paralelismo = int(budgets.get("leilao_paralelismo", 8))
     log.info("leilao: %d site(s), %d município(s) no perímetro", len(sites), len(municipios))
@@ -259,7 +263,7 @@ def fetch(criteria, store, budgets) -> list[Listing]:
     out: list[Listing] = []
     with ThreadPoolExecutor(max_workers=min(paralelismo, len(sites))) as pool:
         futuros = {pool.submit(fetch_site, s, municipios, budgets=budgets,
-                               ja_vistos=ja_vistos): s for s in sites}
+                               ja_vistos=ja_vistos, uf_padrao=uf_padrao): s for s in sites}
         for futuro in as_completed(futuros):
             site = futuros[futuro]
             try:
