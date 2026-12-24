@@ -511,6 +511,10 @@ sites_alvo:
   - cristianodutra.com.br
   - imobiliariapinhal.com.br
   - enricoguilhermeimoveis.com.br
+  # achados em 2026-12-24 (busca web rotina diária), verificados com anúncios reais:
+  - fazendasvaledoparaiba.com.br
+  - busquefazendasbrasil.com.br
+  - territoriodogado.com.br
 
 # ---------------------------------------------------------------- orçamentos
 # Limites rígidos, contabilizados em SQLite, para as cotas gratuitas.
