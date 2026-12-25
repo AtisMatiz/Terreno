@@ -515,6 +515,9 @@ sites_alvo:
   - fazendasvaledoparaiba.com.br
   - busquefazendasbrasil.com.br
   - territoriodogado.com.br
+  # achados em 2026-12-25 (busca web verificação de sites novos), verificados com anúncios reais:
+  - connecttimoveis.com.br
+  - holprop.com
 
 # ---------------------------------------------------------------- orçamentos
 # Limites rígidos, contabilizados em SQLite, para as cotas gratuitas.
