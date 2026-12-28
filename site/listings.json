@@ -1,5 +1,5 @@
 {
- "generated_at": "28/12/2026 às 16:40",
+ "generated_at": "28/12/2026 às 16:44",
  "listings": [
   {
    "key": "0858404401e063cd",
@@ -4925,15 +4925,13 @@
  ],
  "new_count": 0,
  "sources": [
-  "pgfn",
-  "olx",
-  "chavesnamao",
-  "caixa",
-  "facebook"
+  "leilao"
  ],
  "warnings": [
-  "sp.olx.com.br: bloqueado",
-  "www.olx.com.br: bloqueado"
+  "leilaoonline.net: bloqueado",
+  "milanleiloes.com.br: bloqueado",
+  "www.leilaoimovel.com.br: bloqueado",
+  "www.portalzuk.com.br: bloqueado"
  ],
  "secoes": [
   {
