@@ -1,5 +1,5 @@
 {
- "generated_at": "31/12/2026 às 13:37",
+ "generated_at": "31/12/2026 às 13:53",
  "listings": [
   {
    "key": "0858404401e063cd",
@@ -4925,11 +4925,13 @@
  ],
  "new_count": 0,
  "sources": [
-  "sdb_scan"
+  "pgfn",
+  "olx",
+  "chavesnamao",
+  "caixa",
+  "facebook"
  ],
- "warnings": [
-  "www.imovelweb.com.br: bloqueado"
- ],
+ "warnings": [],
  "secoes": [
   {
    "id": "sitios",
