@@ -518,6 +518,8 @@ sites_alvo:
   # achados em 2026-12-25 (busca web verificação de sites novos), verificados com anúncios reais:
   - connecttimoveis.com.br
   - holprop.com
+  # achados em 2026-12-31 (busca web rotina semanal), verificados com anúncios reais:
+  - rodolfoguerraimoveis.com.br
 
 # ---------------------------------------------------------------- orçamentos
 # Limites rígidos, contabilizados em SQLite, para as cotas gratuitas.
